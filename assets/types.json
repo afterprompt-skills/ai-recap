@@ -1,0 +1,154 @@
+{
+ "director": {
+  "match": "fixer",
+  "en": [
+   "One More\nNote Director",
+   "Says “one more thing.” It is already fixed."
+  ],
+  "es": [
+   "Una Cosa\nMás",
+   "Dice “una cosa más” y ya está arreglado."
+  ],
+  "ja": [
+   "もう一言\n監督",
+   "「あと一つ」と言う頃には、もう直ってる"
+  ],
+  "ko": [
+   "한마디 더\n디렉터",
+   "“ㅇㅇ 근데” 하면 이미 고쳐 놨음"
+  ]
+ },
+ "fixer": {
+  "match": "director",
+  "en": [
+   "Instant Fix\nEditor",
+   "Says “one more thing.” It is already fixed."
+  ],
+  "es": [
+   "Arreglo\nInstantáneo",
+   "Dice “una cosa más” y ya está arreglado."
+  ],
+  "ja": [
+   "即修正\n編集者",
+   "「あと一つ」と言う頃には、もう直ってる"
+  ],
+  "ko": [
+   "바로 고침\n편집자",
+   "“ㅇㅇ 근데” 하면 이미 고쳐 놨음"
+  ]
+ },
+ "confider": {
+  "match": "checker",
+  "en": [
+   "3 A.M.\nConfider",
+   "One cries at 3:00. One brings proof at 3:01."
+  ],
+  "es": [
+   "Confesiones\na las 3",
+   "Drama a las 3:00. Pruebas a las 3:01."
+  ],
+  "ja": [
+   "深夜の\nお悩みさん",
+   "3時に泣けば、3時1分に証拠が届く"
+  ],
+  "ko": [
+   "새벽 고민\n상담러",
+   "새벽 3시에 울면 3시 1분에 근거를 가져옴"
+  ]
+ },
+ "checker": {
+  "match": "confider",
+  "en": [
+   "Fact Check\nDetective",
+   "One cries at 3:00. One brings proof at 3:01."
+  ],
+  "es": [
+   "Detective\nde Datos",
+   "Drama a las 3:00. Pruebas a las 3:01."
+  ],
+  "ja": [
+   "裏取り\n刑事",
+   "3時に泣けば、3時1分に証拠が届く"
+  ],
+  "ko": [
+   "팩트 체크\n형사",
+   "새벽 3시에 울면 3시 1분에 근거를 가져옴"
+  ]
+ },
+ "explorer": {
+  "match": "finisher",
+  "en": [
+   "Start It All\nExplorer",
+   "One opens ten tabs. One closes them."
+  ],
+  "es": [
+   "Mil Pestañas\nAbiertas",
+   "Una parte abre diez pestañas. La otra las cierra."
+  ],
+  "ja": [
+   "とりあえず\n探検家",
+   "一人は広げて、一人は終わらせる"
+  ],
+  "ko": [
+   "일단 벌려\n탐험가",
+   "하나는 벌이고 하나는 끝냄"
+  ]
+ },
+ "finisher": {
+  "match": "explorer",
+  "en": [
+   "Last Mile\nFinisher",
+   "One opens ten tabs. One closes them."
+  ],
+  "es": [
+   "Hasta\nel Final",
+   "Una parte abre diez pestañas. La otra las cierra."
+  ],
+  "ja": [
+   "やりきり\n職人",
+   "一人は広げて、一人は終わらせる"
+  ],
+  "ko": [
+   "끝장\n마감러",
+   "하나는 벌이고 하나는 끝냄"
+  ]
+ },
+ "boss": {
+  "match": "narrator",
+  "en": [
+   "Three Line\nBoss",
+   "One reads three lines. One writes thirty."
+  ],
+  "es": [
+   "Jefatura de\nTres Líneas",
+   "Tres líneas para leer. Treinta para escribir."
+  ],
+  "ja": [
+   "三行\n社長",
+   "一人は三行だけ読み、一人は三十行書く"
+  ],
+  "ko": [
+   "세 줄 요약\n사장님",
+   "한 명은 세 줄만 읽고 한 명은 서른 줄을 씀"
+  ]
+ },
+ "narrator": {
+  "match": "boss",
+  "en": [
+   "Full Story\nNarrator",
+   "One reads three lines. One writes thirty."
+  ],
+  "es": [
+   "La Historia\nCompleta",
+   "Tres líneas para leer. Treinta para escribir."
+  ],
+  "ja": [
+   "長文\n解説者",
+   "一人は三行だけ読み、一人は三十行書く"
+  ],
+  "ko": [
+   "구구절절\n설명가",
+   "한 명은 세 줄만 읽고 한 명은 서른 줄을 씀"
+  ]
+ }
+}

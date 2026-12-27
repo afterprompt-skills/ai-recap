@@ -2,6 +2,7 @@
 !assets/story.html
 *.json
 !assets/example.json
+!assets/types.json
 *.zip
 !ai-recap.zip
 *.jsonl

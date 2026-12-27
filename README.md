@@ -5,7 +5,7 @@ Turn a year of conversations into 11 interactive story cards. See your busiest d
 <p align="center">
   <img src="docs/card2.png" width="32%" alt="Sam’s top five topics, led by polishing work emails">
   <img src="docs/card3.png" width="32%" alt="Scratch quiz asking which topic came first in January">
-  <img src="docs/card8.png" width="32%" alt="Sam’s AI type, Midnight Thinker">
+  <img src="docs/card8.png" width="32%" alt="Sam’s AI type, 3 A.M. Confider, with Fact Check Detective as the best match">
 </p>
 
 ## Example conversation
@@ -29,6 +29,19 @@ Download [ai-recap.zip](https://github.com/afterprompt-skills/ai-recap/raw/refs/
 > Make my AI Recap for this year using the chats you can access.
 
 Open the resulting HTML in a browser. Tap either side, swipe or use the arrow keys. Select **All cards** to jump to a story. Scratch the quiz panels or focus one and press Enter.
+
+## Find your match
+
+Everyone gets one of eight types based on their chat habits. Each type has one best match, so you can compare cards with friends.
+
+| Type | Best match |
+|---|---|
+| One More Note Director | Instant Fix Editor |
+| 3 A.M. Confider | Fact Check Detective |
+| Start It All Explorer | Last Mile Finisher |
+| Three Line Boss | Full Story Narrator |
+
+Type names and match lines come in English, Spanish, Japanese and Korean.
 
 ## Personalize your story
 

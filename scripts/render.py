@@ -47,9 +47,20 @@ def render(d):
     fields = {}
     for k, limit in dict(name=8, scope=45, frequency=40, short=14, remark=32,
                          question=82, answer=138, note=40, period=24, keyword=15,
-                         typesplit=21, description=67, pair=32).items():
-        fields[k] = string(d[k], k, limit, {'typesplit':2,'description':2,'answer':4,'question':3}.get(k,1))
-    fields['typename'] = fields['typesplit'].replace('\n',' ')
+                         description=67).items():
+        fields[k] = string(d[k], k, limit, {'description':2,'answer':4,'question':3}.get(k,1))
+    types = json.loads((ASSETS/'types.json').read_text(encoding='utf-8-sig'))
+    check(isinstance(d['type'],str) and d['type'] in types, 'type, choose one of '+', '.join(types))
+    lang = d.get('lang','en')
+    labels = {'en':('My best match','Looking for my'), 'es':('Mi mejor match','Busco mi match'),
+              'ja':('一番相性のいいタイプ','相棒さがし中'), 'ko':('나랑 제일 잘 맞는 유형','내 짝 찾아요')}
+    check(lang in labels, 'lang, choose one of '+', '.join(labels))
+    kind = types[d['type']]
+    fields['matchlabel'], fields['seeklabel'] = labels[lang]
+    fields['typesplit'], fields['pairline'] = kind[lang]
+    fields['lang'], join = lang, '' if lang=='ja' else ' '
+    fields['typename'] = fields['typesplit'].replace('\n',join)
+    fields['pairname'] = types[kind['match']][lang][0].replace('\n',join)
     fields.update(year=str(yr), nextyear=str(yr+1))
     for k, y in [('yr',yr), ('ny',yr+1)]:
         fields.update({k+str(i): c for i,c in enumerate(str(y))})

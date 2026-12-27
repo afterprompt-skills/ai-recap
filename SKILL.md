@@ -35,7 +35,20 @@ Use the field names and array shapes in the example. Write short, specific Engli
 6. **Phrases** — Give five short, genuine expressions and their counts in descending order. Keep the first under 12 characters. Use null for unavailable counts. Quotation marks are added automatically. Write a short remark about the first phrase.
 7. **One conversation** — Set clock to a verified 24-hour HH:MM value or null. Write nightHeading, question, answer and note from a safe exchange. Paraphrase without inventing a response or outcome. The heading changes automatically when time is unavailable.
 8. **Receipt** — Set period to the observed dates. Give five receipt rows with a label and signed integer hours. Use positive values for time saved and negative values for extra time spent. Use only user estimates or measured comparisons. When the evidence is incomplete, set all five values to null. Use equiv for the basis or a short note about missing data. The total is automatic.
-9. **Type** — Make typesplit a short, two-line nickname supported by the chats. Fill keyword, description and pair with a playful interpretation.
+9. **Type** — Set type to one key from the table below. The nickname, best match and match line come from `assets/types.json`, so friends can compare results. Never invent or retranslate them. Set lang to the recap language, "en", "es", "ja" or "ko". For any other language, use "en". Write keyword and description from this person's own habits.
+
+| Key | Nickname | Choose it when this habit stands out | Match |
+|---|---|---|---|
+| director | One More Note Director | Adds another change request after each answer | fixer |
+| fixer | Instant Fix Editor | Pastes their own draft or output and asks to polish it | director |
+| confider | 3 A.M. Confider | Talks through worries late at night | checker |
+| checker | Fact Check Detective | Asks whether it is true and where it came from | confider |
+| explorer | Start It All Explorer | Opens new topics often and moves on | finisher |
+| finisher | Last Mile Finisher | Stays with one topic until it is done | explorer |
+| boss | Three Line Boss | Gives short orders and wants short answers | narrator |
+| narrator | Full Story Narrator | Explains the whole background before asking | boss |
+
+Compare all eight habits across the permitted chats and choose the one with the most supporting examples. If two are close, prefer the one seen more in the last three months. For confider, never reveal what the worries were about. Mention the deciding habit in one line when you deliver the recap.
 10. **Next year** — Give three tasks, each with a two-line title and one practical tip. The renderer sets the year.
 11. **Summary** — The renderer reuses the main results.
 
@@ -47,4 +60,4 @@ Use absolute paths for the working JSON and a new HTML output. For example, from
 python -X utf8 scripts/render.py input.json ai-recap.html
 ```
 
-If validation fails, correct the indicated field. Verify the 11 cards, year, quiz answers, receipt and final summary. When a browser is available, check the text fit in the card grid. Deliver only the HTML and briefly mention the date range and any missing measurements. If a preview blocks scripts, open the downloaded HTML in a browser. Keep transcripts and working files private.
+If validation fails, correct the indicated field. Verify the 11 cards, year, quiz answers, receipt and final summary. When a browser is available, check the text fit in the card grid. Deliver only the HTML and briefly mention the date range and any missing measurements. End with one line suggesting they send the last card to a friend who sounds like their match. If a preview blocks scripts, open the downloaded HTML in a browser. Keep transcripts and working files private.

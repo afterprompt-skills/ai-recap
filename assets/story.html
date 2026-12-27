@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="{{lang}}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -165,6 +165,17 @@
   .stamp{position:absolute;right:12px;top:10px;transform:rotate(-14deg);border:2.5px solid #E11D3F;color:#E11D3F;font-family:Pretendard,sans-serif;font-weight:800;letter-spacing:-.04em;font-size:14px;padding:3px 7px;border-radius:6px}
 
   .obj{width:210px;height:190px;margin-top:4px}
+  .duo{background:#FFEFF2;border-radius:14px;padding:11px 12px 12px;margin-top:12px;display:grid;grid-template-columns:44px 1fr;gap:12px;align-items:center;text-align:left}
+  .duo svg{width:44px;height:44px;display:block}
+  .duo small{display:block;font-size:11.5px;font-weight:700;color:#D81E45;letter-spacing:-.02em}
+  .duo b{display:block;font-family:'Black Han Sans',sans-serif;font-weight:400;font-size:23px;line-height:1.15;margin-top:2px}
+  .duo>div{min-width:0}
+  .duoline{font-size:13px;font-weight:700;line-height:1.4;margin-top:10px;letter-spacing:-.03em}
+  .seek{display:flex;align-items:center;justify-content:center;gap:6px;background:#FFEFF2;border-radius:10px;padding:9px 8px;margin-top:14px;font-size:13px;font-weight:800;color:#D81E45;letter-spacing:-.03em;white-space:nowrap}
+  :lang(es) .tname,:lang(es) .duo b,:lang(es) .sum .tn{font-family:Archivo,sans-serif;font-stretch:88%;font-weight:900;letter-spacing:-.02em}
+  :lang(ja) .tname,:lang(ja) .duo b,:lang(ja) .sum .tn{font-family:"Hiragino Sans","Noto Sans JP","Yu Gothic UI",Meiryo,sans-serif;font-weight:900;letter-spacing:-.02em}
+  :lang(es) .tname{font-size:29px}:lang(es) .sum .tn{font-size:25px}:lang(es) .duo b{font-size:21px}
+  .seek svg{width:14px;height:14px;flex:none}
   .tname{font-family:'Black Han Sans',sans-serif;font-weight:400;letter-spacing:0;font-size:32px;line-height:1.1}
   .kw{display:inline-block;background:#111;color:#fff;border-radius:999px;padding:5px 12px;font-size:12px;font-weight:700;margin-top:8px}
 
@@ -520,14 +531,14 @@ dialog button{background:#111;color:white;border:none;border-radius:30px;font:in
 
       <section class="card bg-lilac" data-n="AI type">
         <div class="oval in">My AI type</div>
-        <svg class="obj pop d1 float"><use href="#moonobj"/></svg>
+        <svg class="obj pop d1 float" style="height:150px"><use href="#moonobj"/></svg>
         <div class="paper in d2" style="padding:14px 16px">
           <div class="arrows"></div>
           <div class="tname" style="margin-top:12px">{{typename}}</div>
           <div class="kw">Keyword · {{keyword}}</div>
           <div class="desc" style="margin-top:10px;font-size:13px">{{description}}</div>
-          <div class="dash"></div>
-          <div style="font-size:12px;font-weight:700">Good matches · <span style="font-weight:500">{{pair}}</span></div>
+          <div class="duo"><svg viewBox="0 0 24 24" fill="#FF2E4D" aria-hidden="true"><path d="M12 21S3 15.2 3 8.8C3 5.9 5.2 4 7.6 4 9.5 4 11.1 5 12 6.6 12.9 5 14.5 4 16.4 4 18.8 4 21 5.900 21 8.800 21 15.200 12 21 12 21z"/></svg><div><small>{{matchlabel}}</small><b>{{pairname}}</b></div></div>
+          <div class="duoline">{{pairline}}</div>
         </div>
       </section>
 
@@ -553,6 +564,7 @@ dialog button{background:#111;color:white;border:none;border-radius:30px;font:in
             <div><small>Top topic</small><b>{{short}}</b></div>
             <div><small>Top phrase</small><b>{{q0}}</b></div>
           </div>
+          <div class="seek"><svg viewBox="0 0 24 24" fill="#FF2E4D" aria-hidden="true"><path d="M12 21S3 15.2 3 8.8C3 5.9 5.2 4 7.6 4 9.5 4 11.1 5 12 6.6 12.9 5 14.5 4 16.4 4 18.8 4 21 5.900 21 8.800 21 15.200 12 21 12 21z"/></svg><span>{{seeklabel}} · {{pairname}}</span></div>
           <div class="barcode" style="margin-top:14px;height:14px"></div>
         </div>
         <div class="cta pop d2" role="button" tabindex="0">Make my own recap</div>
@@ -771,7 +783,7 @@ function size(){
 }
 window.addEventListener('resize',size);size();
 document.fonts.ready.then(()=>{
- document.querySelectorAll('.feat q,.arts .a b,.sum .g b,.tname,.vt .kv b,.band,.yk b,.yk small').forEach(el=>{
+ document.querySelectorAll('.feat q,.arts .a b,.sum .g b,.tname,.duo b,.seek,.vt .kv b,.band,.yk b,.yk small').forEach(el=>{
    let n=parseFloat(getComputedStyle(el).fontSize);
    while(el.scrollWidth>el.clientWidth+1&&n>11){el.style.fontSize=(--n)+'px'}
  });
