@@ -2,6 +2,26 @@
 
 Turn a year of conversations into 11 interactive story cards. See your busiest day, scratch off three quiz answers and find out which line you kept sending back.
 
+<p align="center">
+  <img src="docs/card2.png" width="32%" alt="Sam’s top five topics, led by polishing work emails">
+  <img src="docs/card3.png" width="32%" alt="Scratch quiz asking which topic came first in January">
+  <img src="docs/card8.png" width="32%" alt="Sam’s AI type, Midnight Thinker">
+</p>
+
+## Example conversation
+
+This example and the screenshots above use [Sam’s fictional data](./assets/example.json).
+
+**Sam** — Make my 2026 AI Recap from the chats I uploaded. Call me Sam. Leave the quiz answers a surprise.
+
+**Claude** — Your 11-card recap is ready. Open the HTML file to explore your year. You sent 1,284 messages, and your busiest day was March 4, with 47.
+
+**Sam** — I just finished the quiz. Did I really say “Shorter” that often?
+
+**Claude** — 87 times. Your runner-up was “Not that” at 41. Want the one-word version of your year?
+
+**Sam** — Shorter.
+
 ## Get started
 
 Download [ai-recap.zip](https://github.com/afterprompt-skills/ai-recap/raw/refs/heads/main/ai-recap.zip) and add it as a custom skill in Claude. Enable the skill, then ask
