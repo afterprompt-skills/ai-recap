@@ -1,6 +1,6 @@
 ---
 name: ai-recap
-description: Create an English AI year in review from available conversations or a supplied ChatGPT or Claude export. Use for a personal AI Recap, ChatGPT Wrapped, Claude Wrapped, or an interactive story with a quiz, time receipt and personality card.
+description: Create an English AI year in review from available conversations or a supplied ChatGPT or Claude export. Use for a personal AI Recap, ChatGPT Wrapped, Claude Wrapped, or an interactive story with a quiz, time receipt and personality card, and to turn a finished recap into a vertical story video.
 ---
 
 # AI Recap
@@ -60,4 +60,24 @@ Use absolute paths for the working JSON and a new HTML output. For example, from
 python -X utf8 scripts/render.py input.json ai-recap.html
 ```
 
-If validation fails, correct the indicated field. Verify the 11 cards, year, quiz answers, receipt and final summary. When a browser is available, check the text fit in the card grid. Deliver only the HTML and briefly mention the date range and any missing measurements. End with one line suggesting they send the last card to a friend who sounds like their match. If a preview blocks scripts, open the downloaded HTML in a browser. Keep transcripts and working files private.
+If validation fails, correct the indicated field. Verify the 11 cards, year, quiz answers, receipt and final summary. When a browser is available, check the text fit in the card grid. Deliver only the HTML and briefly mention the date range and any missing measurements. End with one line suggesting they send the last card to a friend who sounds like their match, and mention that you can also turn the recap into a story video. If a preview blocks scripts, open the downloaded HTML in a browser. Keep transcripts and working files private.
+
+## Make a story video
+
+Do this only when the user asks for a video, such as "make it a story video" or "I want to post this". The result is a silent vertical MP4 of about 15 seconds that can be posted as a story. Always use the script below, even if the computer already has other video tools. Do not write your own renderer.
+
+1. Finish the HTML first, including any cards the user added. Check it for names, companies, contact details, money, health and relationships. The video cannot be edited afterwards.
+2. Run `python -X utf8 scripts/video.py --check`.
+3. If it prints `ready`, go to step 5. If not, stop there, ask once in the user's language and wait for the answer. Say that two free tools are needed, Playwright to film the cards and FFmpeg to join them. Say that they go in one folder in the home directory, take about 250 MB, or about 600 MB when neither Chrome nor Edge is installed, and can be removed by deleting that folder. The recap stays on the computer. Do not send the user to a download page or ask them to type commands.
+4. After a yes, run `python -X utf8 scripts/video.py --setup` yourself. It needs internet access and can take a few minutes. Do not install anything another way.
+5. Run the command below with absolute paths and a new file name. It can take a few minutes, so allow at least ten.
+
+```sh
+python -X utf8 scripts/video.py ai-recap.html ai-recap-story.mp4
+```
+
+Steps 4 and 5 start a browser, which sandboxes such as the one in Codex block. There, request permission to run each of these two commands outside the sandbox from the start, and tell the user to approve both.
+
+The video leaves out the quiz, eras, saved conversation, empty receipt and next-year cards. Cards the user added stay in. For a different selection, add `--cards 1,2,6,11` with the card numbers, or `--cards all` for everything except the quiz. Keep it under 60 seconds.
+
+Give the user the MP4 path. Suggest adding music when they post it. If they say no, setup fails or the environment cannot install tools, do not keep trying. Tell them to open the last card and take a screenshot to share instead.

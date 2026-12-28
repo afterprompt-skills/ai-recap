@@ -598,7 +598,7 @@ cards.forEach((c,n)=>{
   c.prepend(h);
   const mark=document.createElement('span');
   mark.className='watermark';
-  mark.textContent='Made with Afterprompt';
+  mark.textContent='@afterprompt';
   (c.querySelector('.sum')||c).appendChild(mark);
 });
 updateStoryAge();

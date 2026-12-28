@@ -43,6 +43,16 @@ Everyone gets one of eight types based on their chat habits. Each type has one b
 
 Type names and match lines come in English, Spanish, Japanese and Korean.
 
+## Share it as a story video
+
+> Turn my recap into a story video.
+
+You get a silent vertical MP4 of about 15 seconds, ready to post. Add music when you upload it.
+
+The first time, your assistant asks before installing two free tools, Playwright and FFmpeg. Say yes, approve the permission prompts, and it does the rest. They stay in one folder named `.ai-recap-video` in your home directory, about 250 MB. Delete the folder to remove them. Your recap is filmed on your own computer.
+
+This needs an assistant that can run programs on your computer, such as Claude Code or Codex. Anywhere else, take a screenshot of the last card.
+
 ## Personalize your story
 
 Each card shows a character icon, **My Story** and the time since the recap was generated. The label starts at **Just now** and changes to minutes, hours and days. No photo is required.
@@ -63,10 +73,10 @@ The sample uses fictional data. The HTML includes all three fonts and runs offli
 
 The counter reads ChatGPT or Claude conversation exports in ZIP or JSON format. It counts user messages within the selected year and time zone. Native CLI logs require a separate conversion. Missing figures appear as dashes. The time receipt needs your own estimates or measured comparisons.
 
-Both Python scripts use the standard library and run locally. If you give a chat export to an AI assistant, that service receives the file. Share only the material you want it to process. Review your cards before sharing them with anyone else.
+The counter and the recap builder use only the Python standard library and run locally. The optional video script installs its two tools only after you agree. If you give a chat export to an AI assistant, that service receives the file. Share only the material you want it to process. Review your cards before sharing them with anyone else.
 
 ## License
 
-The skill and story template are available under the [MIT License](./LICENSE). You may remove the small “Made with Afterprompt” credit from the cards. Keep the license notices when redistributing the software or substantial portions of it.
+The skill and story template are available under the [MIT License](./LICENSE). You may remove the small “@afterprompt” credit from the cards. Keep the license notices when redistributing the software or substantial portions of it.
 
 The bundled fonts retain their own [SIL Open Font Licenses](./assets).
